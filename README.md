@@ -17,7 +17,3 @@ I am an Information Technology student specializing in **Mobile and Web Applicat
 ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge\&logo=git\&logoColor=white)
 
 <br>
-
-### 🛠️ What I'm Working On
-
-* 🏛️ **Capstone Project:** Spearheading the technical delivery of a multi-platform digital ecosystem (Web System & Mobile Application) for *Ashcol Airconditioning Corporation*.
