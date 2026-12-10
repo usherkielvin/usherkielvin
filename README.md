@@ -5,9 +5,7 @@ Software engineer & founder based in the Philippines.
 I build web apps, mobile apps, and tools that make
 everyday work a little easier.
 
-Currently working on internal systems at ASHCOL
-and client projects through
-[Lamig Technologies](https://lamig.ph).
+Currently working on internal systems at [ASHCOL](https://ashcol.com.ph/) and client projects through [Lamig Technologies](https://lamig.ph/).
 
 ### Currently working on
 
