@@ -1,19 +1,27 @@
-# 👋 Hi, I'm Usher Kielvin!
+## Hey, I'm Usher.
 
-### 👨‍💻 Software Engineer & Technical Project Lead | @ National University
+Software engineer & founder based in the Philippines.
 
-I am an Information Technology student specializing in **Mobile and Web Applications**. Operating at the intersection of backend engineering and modern agentic AI development workflows, I focus on systems orchestration—building scalable architectures, designing robust database logic, and managing cross-functional technical teams.
+I build web apps, mobile apps, and tools that make
+everyday work a little easier.
 
-<br>
+Currently working on internal systems at ASHCOL
+and client projects through
+[Lamig Technologies](https://lamig.ph).
 
-### 🛠️ My Tech Stack
+### Currently working on
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge\&logo=spring-boot\&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge\&logo=react\&logoColor=%2361DAFB)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge\&logo=git\&logoColor=white)
+- **ARCH-AIR** — Business management system.
+- **Lamig Technologies** — Client projects and software development.
+- **AURORA** — Undergraduate research on predictive
+  dispatch and AR-assisted installation planning.
 
-<br>
+### Tools I work with
+
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,kotlin,postgres,supabase,docker)](https://skillicons.dev)
+
+### Elsewhere
+
+[Website](https://usherponce.com) ·
+[LinkedIn](https://linkedin.com/in/usherponce) ·
+[Lamig Technologies](https://lamig.ph)
